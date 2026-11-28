@@ -1,0 +1,83 @@
+DefineMenuPage: [YOU CAN'T STOP THIS]
+ConfigurationFile: [You Can't Stop This\you_cant_stop_this.ini]
+Content:	{
+				{	ItemType: [Control]
+					ControlTitle: [Gameplay Modifiers on Grounded]
+					Section: [settings]
+					SettingName: [groundedModifiers]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Enable gameplay modifiers to be used on grounded difficulty. Modifiers are unlocked and bought in Extras as usual, and stay disabled in a Permadeath game and in No Return's daily runs. With Infinite Listen Mode Range on, Listen Mode can also be used on Grounded.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [HUD on Grounded]
+					Section: [settings]
+					SettingName: [groundedHud]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Enable the HUD elements normally disabled on grounded difficulty. In No Return's daily runs the HUD stays hidden on Grounded.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Health and Weapon]
+					Section: [settings]
+					SettingName: [groundedHealthAndWeapon]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: [groundedHud = 1]
+					ControlDependencyDescription:	[
+														To modify this setting, set <b>HUD on Grounded</b> to <b>ON</b>.
+													]
+					ControlDescription:	[
+											Removes the lock from the Health and Weapon HUD on grounded difficulty.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Status Effects]
+					Section: [settings]
+					SettingName: [groundedStatusEffects]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: [groundedHud = 1]
+					ControlDependencyDescription:	[
+														To modify this setting, set <b>HUD on Grounded</b> to <b>ON</b>.
+													]
+					ControlDescription:	[
+											Removes the lock from the status effects HUD on grounded difficulty.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Grab/Strike Prompts]
+					Section: [settings]
+					SettingName: [groundedGrapplePrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: [groundedHud = 1]
+					ControlDependencyDescription:	[
+														To modify this setting, set <b>HUD on Grounded</b> to <b>ON</b>.
+													]
+					ControlDescription:	[
+											Removes the lock from the Grab/Strike prompts on grounded difficulty.
+										]
+				}
+			}
